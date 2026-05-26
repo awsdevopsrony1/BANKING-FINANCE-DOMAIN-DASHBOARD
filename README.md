@@ -188,8 +188,8 @@ bad_loan_per =
 
 ## 👤 Author
 
-**Parth Patoliya**  
-Data Analyst | Power BI Developer  
+**Sourabh Bhattacharya**  
+Data Analyst   
 📧 [Gmail](#) | 💼 [LinkedIn](#) | 🐙 [GitHub](#) | 🗂️ [Project Portfolio](#)
 
 ---
